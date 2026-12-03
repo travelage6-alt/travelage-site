@@ -48,3 +48,11 @@ footer{background:#16142E;color:#d9d6ee;padding:40px 0 90px;margin-top:40px;font
 @media(max-width:860px){.hero{grid-template-columns:1fr}.pic{order:-1}.links{display:none}}
 @media(max-width:600px){.steps,.form{grid-template-columns:1fr}.hero h1{font-size:32px}}
 @media(prefers-reduced-motion:no-preference){.pic svg{animation:rise .8s ease-out both}@keyframes rise{from{transform:translateY(14px);opacity:0}}}
+/* guides */
+.guide{display:grid;grid-template-columns:240px minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:start}
+.toc{position:sticky;top:90px;background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px 20px;font-size:14px}
+.toc ol{margin:10px 0 0;padding-inline-start:18px;display:grid;gap:6px}.toc a{text-decoration:none;color:var(--muted)}.toc a:hover{color:var(--coral)}
+.art-body{max-width:72ch;font-size:17px}.art-body h2{font-size:clamp(22px,2.6vw,28px);margin:34px 0 10px;scroll-margin-top:90px}.art-body h2:first-child{margin-top:0}
+.art-body p{margin:0 0 14px}.art-body ul{margin:0 0 16px;padding-inline-start:22px;display:grid;gap:8px}.art-body b{color:var(--ink)}
+.tk h3 a{color:inherit}
+@media(max-width:860px){.guide{grid-template-columns:1fr}.toc{position:static}}
